@@ -105,10 +105,10 @@
     min-height: 44px;
   }
   .button:hover { filter: brightness(1.08); }
+  p + .button { margin-top: .25rem; }
 
   footer { margin-top: 3.5rem; padding: 1.5rem 0 2.5rem; border-top: 1px solid var(--mist); font-size: 1rem; }
-  .sample { font-size: .95rem; padding: .6rem .9rem; background: var(--mist); border-radius: 4px; margin-top: 1.25rem; }
-</style>
+  </style>
 </head>
 <body>
 
@@ -127,33 +127,39 @@
 
 <main class="wrap">
 
-  <section aria-labelledby="seances">
-    <h2 id="seances">Prochaines séances</h2>
-    <ul class="sessions">
-      <li><strong>Titre du film n° 1</strong><span>Vendredi 12 h 00 · Salle à confirmer</span></li>
-      <li><strong>Titre du film n° 2</strong><span>Samedi 20 h 30 · Salle à confirmer</span></li>
-      <li><strong>Ciné-débat</strong><span>Dimanche 17 h 00 · Salle à confirmer</span></li>
-    </ul>
-  </section>
-
   <section aria-labelledby="association">
     <h2 id="association">Qui sommes-nous ?</h2>
-    <p>Nous sommes une association de passionnés qui font vivre le cinéma dans la vallée de Chamonix : projections, rencontres avec des réalisateurs et soirées thématiques, ouvertes à tous.</p>
+    <p>Les Amis du Cinéma de Chamonix est une association loi 1901 créée le 13 février 2010. Elle a pour but de faire vivre le cinéma à Chamonix et de faire connaître la culture cinématographique dans toute la vallée du Mont-Blanc.</p>
+    <p>Nous sommes des passionnés de cinéma : nous organisons des projections, des festivals, des événements et des rencontres avec des professionnels du métier. Toute personne qui souhaite participer à nos activités est la bienvenue.</p>
   </section>
 
   <section aria-labelledby="adherer">
-    <h2 id="adherer">Rejoindre l'association</h2>
-    <p>Adhérez pour soutenir nos projections et profiter de tarifs réduits.</p>
-    <a class="button" href="mailto:contact@exemple.fr">Adhérer</a>
+    <h2 id="adherer">Adhésion</h2>
+    <p><strong>Offre spéciale :</strong> si vous n'avez pas pris ou renouvelé votre adhésion en 2026, l'adhésion 2027 est offerte et valable dès aujourd'hui, soit près de trois mois gratuits.</p>
+    <p>Votre adhésion soutient un cinéma indépendant, les films d'art et essai, les intervenants invités, les festivals et les moments conviviaux.</p>
+    <a class="button" href="https://www.helloasso.com/associations/les-amis-du-cinema-chamonix" target="_blank" rel="noopener">Adhérer sur HelloAsso</a>
+  </section>
+
+  <section aria-labelledby="avantages">
+    <h2 id="avantages">Vos avantages d'adhérent</h2>
+    <ul class="sessions">
+      <li><strong>Place à 6 €</strong><span>Tarif réduit lors des films et événements organisés par l'association.</span></li>
+      <li><strong>CinéPass Chamonix</strong><span>10 places pour 60 €, soit 6 € la place. Valable 6 mois, rechargeable avant la fin de validité pour ne pas perdre vos places restantes.</span></li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="programme">
+    <h2 id="programme">Au programme</h2>
+    <p>Les séances ont lieu au cinéma Le Vox, à Chamonix. Retrouvez les films de la semaine, les horaires et les événements sur le site du cinéma.</p>
+    <a class="button" href="https://www.cinemavox-chamonix.com/films/" target="_blank" rel="noopener">Voir le programme du Vox</a>
   </section>
 
   <section aria-labelledby="contact">
-    <h2 id="contact">Nous contacter</h2>
+    <h2 id="contact">Nous suivre</h2>
     <p>
-      Courriel : <a href="mailto:contact@exemple.fr">contact@exemple.fr</a><br>
-      Adresse : à compléter, 74400 Chamonix-Mont-Blanc
+      Actualités de l'association : <a href="https://www.facebook.com/amisducinema" target="_blank" rel="noopener">page Facebook des Amis du Cinéma</a><br>
+      Le cinéma : <a href="https://www.cinemavox-chamonix.com/les-amis-du-cinema/" target="_blank" rel="noopener">cinemavox-chamonix.com</a>
     </p>
-    <p class="sample">Contenu d'exemple : ce texte sera remplacé par les informations réelles de l'association.</p>
   </section>
 
 </main>
